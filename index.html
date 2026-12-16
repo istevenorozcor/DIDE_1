@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tablero de Control DIDE</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="inicio">
+<div class="portada">
+  <img class="bandera" src="bandera.png" alt="">
+  <div style="flex:1"><h1>Tablero de Control<br>DIDE</h1><div class="tricolor" style="margin-top:12px"></div></div>
+  <img class="logo" src="logo_dnp.png" alt="DNP">
+</div>
+<main>
+  <div class="secciones">
+    <section class="seccion">
+      <div class="num">A</div>
+      <h2>Compromisos DIDE PND 2026-2030 y PAA 2027</h2>
+      <div class="cifras"><div><b id="n-paa">–</b><span>Productos PAA 2027</span></div><div><b id="n-pnd">–</b><span>Iniciativas PND</span></div></div>
+      <div class="acciones">
+        <a class="btn prim" href="compromisos.html">Red de relaciones</a>
+        <a class="btn" href="compromisos.html?fuente=PAA">PAA 2027</a>
+        <a class="btn" href="compromisos.html?fuente=PND">PND 2026-2030</a>
+        <a class="btn" href="compromisos.html?prio=Alta"><span class="punto" style="background:var(--alta)"></span>Prioridad Alta</a>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="num">B</div>
+      <h2>Herramienta de Seguimiento</h2>
+      <div class="cifras"><div><b id="n-act">–</b><span>Actividades</span></div><div><b id="n-rep">–</b><span>Reportes</span></div></div>
+      <div class="acciones">
+        <a class="btn prim" href="seguimiento.html">Reportar avance</a>
+        <a class="btn" href="seguimiento.html?resp=SCTI">SCTI</a>
+        <a class="btn" href="seguimiento.html?resp=SDP">SDP</a>
+        <a class="btn" href="seguimiento.html?resp=DIDE">DIDE</a>
+        <a class="btn" href="seguimiento.html#resumen">Resumen por actividad</a>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="num">C</div>
+      <h2>Indicadores Meta</h2>
+      <div class="cifras"><div><b id="n-ind">–</b><span>Indicadores</span></div><div><b id="n-hor">–</b><span>Horizonte</span></div></div>
+      <div class="acciones" id="acc-ind"></div>
+    </section>
+  </div>
+</main>
+<footer><div class="tricolor"></div></footer>
+<script src="config.js"></script>
+<script src="comun.js"></script>
+<script src="indicadores.js"></script>
+<script src="reportes.js"></script>
+<script>
+const I = window.INDICADORES?.indicadores || [];
+$("#n-ind").textContent = I.length;
+$("#n-hor").textContent = I.length ? Math.max(...I.map(i => i.pronostico.at(-1)[0])) : "–";
+const CORTO = {pib:"PIB", no_mineras:"Bienes NME", servicios:"Servicios", ied:"IED", visitantes:"Visitantes", id_pib:"I+D / PIB"};
+$("#acc-ind").innerHTML = '<a class="btn prim" href="indicadores.html">Gráficas</a>' + I.map(i => `<a class="btn" href="indicadores.html?ver=${esc(i.id)}">${esc(CORTO[i.id] || i.nombre)}</a>`).join("");
+cargarDatos().then(d => {
+  $("#n-paa").textContent = d.paa.length;
+  $("#n-pnd").textContent = d.pnd.length;
+  $("#n-act").textContent = d.paa.length + d.pnd.length;
+}).catch(errorCarga);
+Reportes.listar().then(r => $("#n-rep").textContent = r.length).catch(() => {});
+</script>
+</body>
+</html>

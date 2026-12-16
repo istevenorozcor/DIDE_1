@@ -1,0 +1,121 @@
+indicador,anio,valor,fuente
+id_pib,2000,0.13106,Banco Mundial
+id_pib,2001,0.1329,Banco Mundial
+id_pib,2002,0.15559,Banco Mundial
+id_pib,2003,0.17398,Banco Mundial
+id_pib,2004,0.16964,Banco Mundial
+id_pib,2005,0.16557,Banco Mundial
+id_pib,2006,0.16427,Banco Mundial
+id_pib,2007,0.18307,Banco Mundial
+id_pib,2008,0.19541,Banco Mundial
+id_pib,2009,0.19351,Banco Mundial
+id_pib,2010,0.19358,Banco Mundial
+id_pib,2011,0.19842,Banco Mundial
+id_pib,2012,0.22116,Banco Mundial
+id_pib,2013,0.25761,Banco Mundial
+id_pib,2014,0.30317,Banco Mundial
+id_pib,2015,0.36542,Banco Mundial
+id_pib,2016,0.27051,Banco Mundial
+id_pib,2017,0.26109,Banco Mundial
+id_pib,2018,0.31233,Banco Mundial
+id_pib,2019,0.32201,Banco Mundial
+id_pib,2020,0.2894,Banco Mundial
+id_pib,2021,0.26,OCyT
+id_pib,2022,0.21,OCyT
+id_pib,2023,0.31,OCyT
+ied,2000,2436.5,Banco Mundial
+ied,2001,2541.9,Banco Mundial
+ied,2002,2133.7,Banco Mundial
+ied,2003,1720.5,Banco Mundial
+ied,2004,3115.6,Banco Mundial
+ied,2005,10235.4,Banco Mundial
+ied,2006,6750.6,Banco Mundial
+ied,2007,8885.8,Banco Mundial
+ied,2008,10564.2,Banco Mundial
+ied,2009,8034.7,Banco Mundial
+ied,2010,6430.0,Banco Mundial
+ied,2011,14647.0,Banco Mundial
+ied,2012,15040.0,Banco Mundial
+ied,2013,16210.4,Banco Mundial
+ied,2014,16168.7,Banco Mundial
+ied,2015,11620.5,Banco Mundial
+ied,2016,13857.9,Banco Mundial
+ied,2017,13700.9,Banco Mundial
+ied,2018,11298.7,Banco Mundial
+ied,2019,13989.2,Banco Mundial
+ied,2020,7458.6,Banco Mundial
+ied,2021,9561.3,Banco Mundial
+ied,2022,17182.2,Banco Mundial
+ied,2023,16793.7,Banco Mundial
+ied,2024,13683.9,Banco Mundial
+ied,2025,11571.1,Banco Mundial
+no_mineras,2015,15063,MinCIT
+no_mineras,2016,14192,MinCIT
+no_mineras,2017,14942,MinCIT
+no_mineras,2018,15300,Analdex (aprox.)
+no_mineras,2019,15309.5,MinCIT
+no_mineras,2020,14610,MinCIT
+no_mineras,2021,18188,MinCIT
+no_mineras,2022,21607.7,MinCIT
+no_mineras,2023,19893,MinCIT
+no_mineras,2024,22004,DANE - Analdex
+no_mineras,2025,26388.9,MinCIT
+pib,2000,2.92486148176778,Banco Mundial
+pib,2001,1.67789830787579,Banco Mundial
+pib,2002,2.50398046659659,Banco Mundial
+pib,2003,3.91827190322513,Banco Mundial
+pib,2004,5.33302206759905,Banco Mundial
+pib,2005,4.82876110773741,Banco Mundial
+pib,2006,6.71686869844402,Banco Mundial
+pib,2007,6.73819469090975,Banco Mundial
+pib,2008,3.28344618616541,Banco Mundial
+pib,2009,1.13964864548062,Banco Mundial
+pib,2010,4.49465897070922,Banco Mundial
+pib,2011,6.94789198173555,Banco Mundial
+pib,2012,3.91263576716115,Banco Mundial
+pib,2013,5.13399351995672,Banco Mundial
+pib,2014,4.49903000110972,Banco Mundial
+pib,2015,2.95590137527523,Banco Mundial
+pib,2016,2.08738250162794,Banco Mundial
+pib,2017,1.35936086788746,Banco Mundial
+pib,2018,2.56432428277704,Banco Mundial
+pib,2019,3.18685539245533,Banco Mundial
+pib,2020,-7.18591413760859,Banco Mundial
+pib,2021,10.8011981904878,Banco Mundial
+pib,2022,7.32827729427979,Banco Mundial
+pib,2023,0.841819555752039,Banco Mundial
+pib,2024,1.49330728771066,Banco Mundial
+pib,2025,2.64201548985928,Banco Mundial
+servicios,2000,2062.0,Banco Mundial
+servicios,2001,2202.7,Banco Mundial
+servicios,2002,1890.3,Banco Mundial
+servicios,2003,1929.6,Banco Mundial
+servicios,2004,2437.3,Banco Mundial
+servicios,2005,2956.2,Banco Mundial
+servicios,2006,3695.5,Banco Mundial
+servicios,2007,4572.0,Banco Mundial
+servicios,2008,5465.0,Banco Mundial
+servicios,2009,5372.2,Banco Mundial
+servicios,2010,6023.5,Banco Mundial
+servicios,2011,6525.7,Banco Mundial
+servicios,2012,7547.8,Banco Mundial
+servicios,2013,8284.5,Banco Mundial
+servicios,2014,8527.7,Banco Mundial
+servicios,2015,8434.4,Banco Mundial
+servicios,2016,8705.6,Banco Mundial
+servicios,2017,9536.0,Banco Mundial
+servicios,2018,10731.0,Banco Mundial
+servicios,2019,10668.4,Banco Mundial
+servicios,2020,5914.7,Banco Mundial
+servicios,2021,8177.9,Banco Mundial
+servicios,2022,14009.0,Banco Mundial
+servicios,2023,16018.8,Banco Mundial
+servicios,2024,18035.4,Banco Mundial
+servicios,2025,19970.1,Banco Mundial
+visitantes,2019,4.530574,MinCIT
+visitantes,2020,1.396052,MinCIT
+visitantes,2021,2.173519,MinCIT
+visitantes,2022,4.721656,MinCIT
+visitantes,2023,6.170221,MinCIT
+visitantes,2024,7.07143,MinCIT
+visitantes,2025,6.496458,MinCIT (preliminar)
